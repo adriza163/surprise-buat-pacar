@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Surprise!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Area Kuis -->
+    <div class="container" id="quiz-container">
+        <h1 id="question-text">Halo Pacar Acuwwww!!❤️❤️❤️</h1>
+        <div class="button-group">
+            <button class="btn btn-yes" id="yes-btn" onclick="nextQuestion()">Iya!</button>
+            <button class="btn btn-no" id="no-btn">Tidak</button>
+        </div>
+    </div>
+
+    <!-- Area Galeri -->
+    <div class="container hide" id="gallery-container">
+        <h1>Hehe, aku tahu kamu bakal jawab iya! ❤️</h1>
+        <p>Inilah kenapa kamu itu spesial buat aku...</p>
+
+        <!-- Slider Container -->
+        <div class="slider-wrapper">
+            <button class="slide-btn prev-btn" id="prev-btn" onclick="prevSlide()">❮</button>
+
+            <div class="slider-container">
+                <div class="slider-track" id="slider-track">
+                    <div class="slide"><img src="images/foto1.jpg" alt="Sayangg Acuwwww"></div>
+                    <div class="slide"><img src="images/foto2.jpg" alt="Cantiknya Acuwwww"></div>
+                    <div class="slide"><img src="images/foto3.jpg" alt="Lucunya Acuwwww"></div>
+                    <div class="slide"><img src="images/foto4.jpg" alt="Lovvvv Pacar aku banyak banyakkkk"></div>
+                    <div class="slide"><img src="images/foto5.jpg" alt="Sayanggg bangett bangett bangett sama kamuu"></div>
+                    <div class="slide"><img src="images/foto6.jpg" alt="Mwahhhhhh"></div>
+                    <div class="slide"><img src="images/foto7.jpg" alt="Cuuuu banget kitaaaa"></div>
+                    <div class="slide"><img src="images/foto8.jpg" alt="Woppyuuuu sayangggg"></div>
+                    <div class="slide"><img src="images/foto9.jpg" alt="yeyeyeyyyyy"></div>
+                    <div class="slide"><img src="images/foto10.jpg" alt="Peyukkkk Peyukkkkk"></div>
+                </div>
+            </div>
+
+            <button class="slide-btn next-btn" id="next-btn" onclick="nextSlide()">❯</button>
+        </div>
+
+        <!-- Caption di luar container gambar (otomatis ganti) -->
+        <p class="external-caption" id="caption-text"></p>
+
+        <!-- Footer teks di dalam container agar sejajar di bawah -->
+        <p class="footer-text">Aku sayang kamu! ❤️</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
